@@ -1,0 +1,1 @@
+La documentation ne vous aide pas ou n'est pas assez claire ? Rejoint le discord : **(coming soon!)**
