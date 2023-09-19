@@ -3,7 +3,8 @@ Les Events permets une variétés de choses, vous pouvez importer vos librarys a
 > [NOTE] Les Events sont encore une fonctionnalité bêta
 
 ## Utilisation
-Les Events fonctionne pratiquement de la même façon que les commandes
+Les Events fonctionne pratiquement de la même façon que les commandes, une fonction dans la class "events". Le nom de la fonction sera le nom de l'Event, la Liste des Events va vous aidez à trouver ce que vous avez besoin.
 
-* Une class
-* > Une fonction
+
+
+## Liste des Events
