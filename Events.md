@@ -8,3 +8,9 @@ Les Events fonctionne pratiquement de la même façon que les commandes, une fon
 
 
 ## Liste des Events
+Voici la liste des Events disponible sur Asap.
+
+| Event | Description |
+| --- | --- |
+| onStarting | Au démarrage d'asap, pratique pour l'importation |
+| commandSend | A l'envoi d'une commande de l'utilisateur |
