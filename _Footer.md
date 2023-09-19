@@ -1,1 +1,1 @@
-La documentation ne vous aide pas ou n'est pas assez claire ? Rejoint le discord : **(coming soon!)**
+Vous ne trouvez pas ce que vous cherchez ? Demandez au développeur sur Discord : jamesfrench_
