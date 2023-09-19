@@ -3,7 +3,7 @@ Les Events permets une variétés de choses, vous pouvez importer vos librarys a
 > [NOTE] Les Events sont encore une fonctionnalité bêta
 
 ## Utilisation
-Les Events fonctionne pratiquement de la même façon que les commandes, une fonction dans la class "events". Le nom de la fonction sera le nom de l'Event, la liste des Events va vous aidez à trouver ce que vous avez besoin.
+Les Events fonctionne pratiquement de la même façon que les commandes, une fonction dans la class "events". Le nom de la fonction sera le nom de l'Event, la [liste des Events](https://github.com/JamesMinoucha/Asap/wiki/Events#liste-des-events) va vous aidez à trouver ce que vous avez besoin.
 
 
 
