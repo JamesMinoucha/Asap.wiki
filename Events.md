@@ -1,4 +1,4 @@
-Les Events permets une variétés de choses, et vous ouvre à beaucoup plus de possibilité. comme les commandes, l'utilisation des Events est simple comme bonjour. Si vous voulez apprendre l'utilisation des Events, rendez vous sur cette partie.
+Les Events permets une variétés de choses, et vous ouvre à beaucoup plus de possibilité. comme les commandes, l'utilisation des Events est simple comme bonjour. Si vous voulez apprendre l'utilisation des Events, rendez vous sur [cette partie](https://github.com/JamesMinoucha/Asap/wiki/Events#utilisation).
 
 > En développement, indisponible pour le moment
 
