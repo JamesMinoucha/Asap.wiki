@@ -6,9 +6,19 @@ Les Events permets une variétés de choses, et vous ouvre à beaucoup plus de p
 Les Events on approximativement le même système que les commandes
 
 ## Utilisation
-Les Events fonctionne pratiquement de la même façon que les commandes, une fonction dans la class "events". Le nom de la fonction sera le nom de l'Event, la [liste des Events](https://github.com/JamesMinoucha/Asap/wiki/Events#liste-des-events) va vous aidez à trouver ce que vous avez besoin, technique alternative, vous pouvez print les informations de l'Event.
+### Partie 1 - Comphréension
+Les Events fonctionne pratiquement de la même façon que les commandes, il vous suffit de créer une nouvelle class `events` et d'y mettre des définition avec le nom des Events souhaiter, la fonction sera automatiquement appelé à chaque fois que l'événement se produira. La [liste des Events](https://github.com/JamesMinoucha/Asap/wiki/Events#liste-des-events).
 
+Premièrement, un Event peut embarqué des informations utile. Pour l'exemple, nous allons nous avancer sur l'Event `whenCommandSend`, pour récupérer par exemple la commande qui a été taper, nous allons avant devoir récupérer le nom de la valeur qui lui est attribué. Pour cela, nous avons deux possibilité, premièrement allez le récupérer ici sur la documentation, ou alors `print` les paramètres pour le trouver.
 
+Pour cela, il faudra comprendre la récupération des paramètres, nous allons mettre un paramètre `infos`, ou celui qu'on veut, qui permettra de recevoir tout les informations, et ensuite on exécutera `print(infos)`. Cela renvera ça :
+```py
+({'command': 'clear', 'commandResult': True},)
+```
+
+### Partie 2 - Mise en place
+
+### Partie 3 - En profondeur
 
 ## Liste des Events
 Voici la liste des Events disponible sur Asap.
@@ -16,13 +26,13 @@ Voici la liste des Events disponible sur Asap.
 | Event | Description |
 | --- | --- |
 | `onStarting` | Au démarrage d'asap, pratique pour l'importation |
-| `commandSend` | A l'envoi d'une commande de l'utilisateur |
+| `whenCommandSend` | A l'envoi d'une commande de l'utilisateur |
 
 Voici les informations et paramètres pour chaque Events, pour récupérer ces informations, vous allez utiliser comme paramètres "*args" et utiliser le nom de l'informations, voici un exemple :
 
 ```py
-def commandSend(*args):
-    print(args["command"])
+def whenCommandSend(infos):
+    print(infos["command"])
     # Lors de l'envoi d'une commande, renvoi ce que l'utilisateur à marqué
 ```
 
@@ -37,9 +47,9 @@ L'Event `onStarting` s'exécute à l'ouverture d'asap, juste après l'importatio
 </details>
 <details>
 
-<summary>commandSend</summary>
+<summary>whenCommandSend</summary>
 
-L'Event `commandSend` s'exécute quand l'utilisateur exécute une commande, l'event est envoyé au moment ou la touche Entré est appuyer. Pour information, la commande peut mener à une erreur et cela enverra comme même l'Event.
+L'Event `whenCommandSend` s'exécute quand l'utilisateur exécute une commande, l'Event est envoyé au moment ou la touche Entré est appuyer. Pour information, la commande peut mener à une erreur et cela enverra comme même l'Event.
 
 1. `command` - La commande que l'utilisateur à entrer
 2. `commandResult` - Renvoi False si le résultat de la commande est une erreur
