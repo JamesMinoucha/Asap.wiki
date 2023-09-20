@@ -30,12 +30,11 @@ Voici la liste des Events disponible sur Asap.
 | `onStarting` | Au démarrage d'asap, pratique pour l'importation |
 | `whenCommandSend` | A l'envoi d'une commande de l'utilisateur |
 
-Voici les informations et paramètres pour chaque Events, pour récupérer ces informations, vous allez utiliser comme paramètres "*args" et utiliser le nom de l'informations, voici un exemple :
+Voici les informations et paramètres pour chaque Events, pour récupérer ces informations, vous pouvez mettre n'importe quel paramètres et les informations seront envoyer en tuple
 
 ```py
-def whenCommandSend(infos):
-    print(infos["command"])
-    # Lors de l'envoi d'une commande, renvoi ce que l'utilisateur à marqué
+def importantEvent(infos):
+    a = infos["command"]
 ```
 
 <details>
