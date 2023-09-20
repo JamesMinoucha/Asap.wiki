@@ -11,7 +11,7 @@ Les Events fonctionne pratiquement de la même façon que les commandes, il vous
 
 Premièrement, un Event peut embarqué des informations utile. Pour l'exemple, nous allons nous avancer sur l'Event `whenCommandSend`, pour récupérer par exemple la commande qui a été taper, nous allons avant devoir récupérer le nom de la valeur qui lui est attribué. Pour cela, nous avons deux possibilité, premièrement allez le récupérer ici sur la documentation, ou alors `print` les paramètres pour le trouver.
 
-Pour cela, il faudra comprendre la récupération des paramètres, nous allons mettre un paramètre `infos`, ou celui qu'on veut, qui permettra de recevoir tout les informations, et ensuite on exécutera `print(infos)`. Cela renvera `{'command': 'commandeImportante', 'commandResult': True}` et nous pouvons apercevoir la valeur `command`, bravo !
+Pour cela, il faudra comprendre la récupération des paramètres, nous allons mettre un paramètre `infos`, ou celui qu'on veut, qui permettra de recevoir tout les informations en tuple, et ensuite on exécutera `print(infos)`. Cela renvera `{'command': 'commandeImportante', 'commandResult': True}` et nous pouvons apercevoir la valeur `command`, bravo !
 
 Voici un exemple d'utilisation d'Event fonctionnel :
 ```py
@@ -30,7 +30,7 @@ Voici la liste des Events disponible sur Asap.
 | `onStarting` | Au démarrage d'asap, pratique pour l'importation |
 | `whenCommandSend` | A l'envoi d'une commande de l'utilisateur |
 
-Voici les informations et paramètres pour chaque Events, pour récupérer ces informations, vous pouvez mettre n'importe quel paramètres et les informations seront envoyer en tuple
+Voici les informations et paramètres pour chaque Events, pour récupérer ces informations, vous pouvez mettre n'importe quel paramètres et les informations seront envoyer en tuple, voici un exemple :
 
 ```py
 def importantEvent(infos):
