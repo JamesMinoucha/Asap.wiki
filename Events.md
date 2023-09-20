@@ -6,19 +6,21 @@ Les Events permets une variétés de choses, et vous ouvre à beaucoup plus de p
 Les Events on approximativement le même système que les commandes
 
 ## Utilisation
-### Partie 1 - Comphréension
+
 Les Events fonctionne pratiquement de la même façon que les commandes, il vous suffit de créer une nouvelle class `events` et d'y mettre des définition avec le nom des Events souhaiter, la fonction sera automatiquement appelé à chaque fois que l'événement se produira. La [liste des Events](https://github.com/JamesMinoucha/Asap/wiki/Events#liste-des-events).
 
 Premièrement, un Event peut embarqué des informations utile. Pour l'exemple, nous allons nous avancer sur l'Event `whenCommandSend`, pour récupérer par exemple la commande qui a été taper, nous allons avant devoir récupérer le nom de la valeur qui lui est attribué. Pour cela, nous avons deux possibilité, premièrement allez le récupérer ici sur la documentation, ou alors `print` les paramètres pour le trouver.
 
-Pour cela, il faudra comprendre la récupération des paramètres, nous allons mettre un paramètre `infos`, ou celui qu'on veut, qui permettra de recevoir tout les informations, et ensuite on exécutera `print(infos)`. Cela renvera ça :
+Pour cela, il faudra comprendre la récupération des paramètres, nous allons mettre un paramètre `infos`, ou celui qu'on veut, qui permettra de recevoir tout les informations, et ensuite on exécutera `print(infos)`. Cela renvera `{'command': 'commandeImportante', 'commandResult': True}` et nous pouvons apercevoir la valeur `command`, bravo !
+
+Voici un exemple d'utilisation d'Event fonctionnel :
 ```py
-({'command': 'clear', 'commandResult': True},)
+def whenCommandSend(infos):
+    print(infos["command"])
+    # Lors de l'envoi d'une commande, renvoi ce que l'utilisateur à marqué
 ```
 
-### Partie 2 - Mise en place
-
-### Partie 3 - En profondeur
+Sur ce, bon coding !
 
 ## Liste des Events
 Voici la liste des Events disponible sur Asap.
