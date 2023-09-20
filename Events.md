@@ -3,7 +3,7 @@ Les Events permets une variétés de choses, et vous ouvre à beaucoup plus de p
 > En développement, indisponible pour le moment
 
 ## Fonctionnement
-Les Events on approximativement le même système que les commandes
+Fonctionnement logique des Events, arrive bientôt...
 
 ## Utilisation
 
