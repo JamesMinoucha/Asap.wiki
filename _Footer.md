@@ -1,1 +1,1 @@
-Vous ne trouvez pas ce que vous cherchez ? Demandez au développeur sur Discord : jamesfrench_
+Need more help? Do not hesitate to contact me on discord: Jamesfrench_
