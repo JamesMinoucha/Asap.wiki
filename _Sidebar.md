@@ -1,4 +1,3 @@
 # Developer Section
-Commands
-
+Introduction
 Events
